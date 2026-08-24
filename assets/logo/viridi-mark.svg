@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="72" viewBox="0 0 84 72" role="img" aria-label="Viridi Data mark">
+<clipPath id="core"><rect x="10" y="8" width="20" height="56" rx="10"/></clipPath>
+<g clip-path="url(#core)"><rect x="10" y="8" width="20" height="11" fill="#95CE8E"/><rect x="10" y="19" width="20" height="11" fill="#356B49"/><rect x="10" y="30" width="20" height="11" fill="#1E4230"/><rect x="10" y="41" width="20" height="11" fill="#E0BE7E"/><rect x="10" y="52" width="20" height="12" fill="#A55A34"/></g>
+<rect x="10" y="8" width="20" height="56" rx="10" fill="none" stroke="#182019" stroke-width="2.4"/>
+<rect x="40" y="11.0" width="30" height="5" rx="2.5" fill="#95CE8E"/><rect x="40" y="22.0" width="20" height="5" rx="2.5" fill="#356B49"/><rect x="40" y="33.0" width="38" height="5" rx="2.5" fill="#1E4230"/><rect x="40" y="44.0" width="16" height="5" rx="2.5" fill="#E0BE7E"/><rect x="40" y="55.5" width="26" height="5" rx="2.5" fill="#A55A34"/>
+</svg>
